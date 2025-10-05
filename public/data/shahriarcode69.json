@@ -1,0 +1,13 @@
+{
+  "name": "Shahriar",
+  "location": "Dhaka, Bangladesh",
+  "bio": "A front-end developer who loves to make websites and teach other people how to do it",
+  "avatar": "https://github.com/shahriarcode69.png",
+  "portfolio": "https://shahriarcode.vercel.app/",
+  "skills": ["React", "TailwindCSS", "JavaScript", "TypeScript", "Git", "Github"],
+  "social": {
+    "GitHub": "https://github.com/shahriarcode69",
+    "Twitter": "https://x.com/ShahriarCode",
+    "LinkedIn": "https://www.linkedin.com/in/<linkedin-username>"
+  }
+}
